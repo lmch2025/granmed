@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   /* Domaines de préversion autorisés à charger les chunks HMR (évite les ChunkLoadError). */
   allowedDevOrigins: ["localhost", "127.0.0.1", "*.space-z.ai"],
   /* config options here */
+  images: {
+    unoptimized: true,
+  },
   typescript: {
     ignoreBuildErrors: true,
   },
