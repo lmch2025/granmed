@@ -5,7 +5,7 @@ description: Ligne éditoriale d'excellence, SEO gaming, GEO et AIO extrême pou
 
 # Granmed.store — Ligne Éditoriale d'Excellence, SEO Gaming, GEO, AIO & Monétisation Affiliée (FR / EN)
 
-Ce skill définit la charte éditoriale, neuroscientifique, technique et commerciale obligatoire pour tout contenu publié sur **Granmed.store** (`https://www.granmed.store`). Il fusionne l'architecture de citabilité IA de `friandises-master-guidelines` avec l'univers des **20 jeux de QI, de mémoire, de logique et de réflexes** de Granmed.store.
+Ce skill définit la charte éditoriale, neuroscientifique, technique et commerciale obligatoire pour tout contenu publié sur **Granmed.store** (`https://www.granmed.store`). Il unifie la méthode **SGA™ (SEO + GEO + AIO)** importée de B2B Pro avec l'univers des **20 jeux de QI, de mémoire, de logique et de réflexes** de Granmed.store. Tout contenu est vérifié par machine avant déploiement et réindexation via `bun run blog:verify`.
 
 ---
 

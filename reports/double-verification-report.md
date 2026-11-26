@@ -1,8 +1,8 @@
 # Rapport de Double Vérification SEO, GEO & AIO — Granmed.store
 
-- **Date de l'audit** : 2026-11-10T13:18:05.532Z
+- **Date de l'audit** : 2026-11-26T19:15:56.588Z
 - **Statut Global** : **100% PASS** (0 erreur)
-- **Articles audités** : 10 (5 FR + 5 EN)
+- **Articles audités** : 26 (13 FR + 13 EN)
 
 ## 1. Résultat des 5 Contrôles Obligatoires
 
@@ -18,6 +18,22 @@
 
 | Langue | Route Canonique | Route Jumelle | Mots | Stats Chiffrées | Sources E-E-A-T | FAQ | Statut |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **FR** | `/fr/blog/jeu-memory-plasticite-hippocampe-omega-3-sommeil-reparateur` | `/en/blog/memory-match-hippocampal-plasticity-omega-3-deep-sleep-recall` | 883 | 8 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/memory-match-hippocampal-plasticity-omega-3-deep-sleep-recall` | `/fr/blog/jeu-memory-plasticite-hippocampe-omega-3-sommeil-reparateur` | 855 | 8 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/fluidite-verbale-acces-lexical-anagrammes-gymnastique-linguistique` | `/en/blog/verbal-fluency-lexical-retrieval-anagram-word-puzzles-cognitive-reserve` | 952 | 12 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/verbal-fluency-lexical-retrieval-anagram-word-puzzles-cognitive-reserve` | `/fr/blog/fluidite-verbale-acces-lexical-anagrammes-gymnastique-linguistique` | 879 | 12 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/rotation-mentale-geometrie-spatiale-puzzles-blocs-cognitifs` | `/en/blog/mental-rotation-spatial-reasoning-block-puzzles-parietal-lobe` | 880 | 7 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/mental-rotation-spatial-reasoning-block-puzzles-parietal-lobe` | `/fr/blog/rotation-mentale-geometrie-spatiale-puzzles-blocs-cognitifs` | 871 | 8 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/temps-de-reaction-reflexes-visuo-moteurs-entrainement-cognitif` | `/en/blog/reaction-time-visuomotor-reflexes-cognitive-processing-speed` | 995 | 17 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/reaction-time-visuomotor-reflexes-cognitive-processing-speed` | `/fr/blog/temps-de-reaction-reflexes-visuo-moteurs-entrainement-cognitif` | 893 | 17 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/jeux-fusion-zen-gestion-stress-micro-recompenses-dopamine` | `/en/blog/zen-merge-games-stress-relief-dopamine-micro-rewards` | 903 | 6 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/zen-merge-games-stress-relief-dopamine-micro-rewards` | `/fr/blog/jeux-fusion-zen-gestion-stress-micro-recompenses-dopamine` | 892 | 7 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/mots-croises-express-reserve-cognitive-intelligence-cristallisee` | `/en/blog/mini-crosswords-cognitive-reserve-crystallized-intelligence` | 908 | 7 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/mini-crosswords-cognitive-reserve-crystallized-intelligence` | `/fr/blog/mots-croises-express-reserve-cognitive-intelligence-cristallisee` | 884 | 9 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/empan-mnesique-memoire-travail-techniques-memorisation-rapide` | `/en/blog/working-memory-span-millers-law-chunking-techniques` | 874 | 8 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/working-memory-span-millers-law-chunking-techniques` | `/fr/blog/empan-mnesique-memoire-travail-techniques-memorisation-rapide` | 879 | 8 | 3 | 5 | **PASS** |
+| **FR** | `/fr/blog/calcul-mental-rapide-techniques-trachtenberg-gymnastique-cerebrale` | `/en/blog/speed-mental-math-trachtenberg-system-cognitive-training` | 904 | 8 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/speed-mental-math-trachtenberg-system-cognitive-training` | `/fr/blog/calcul-mental-rapide-techniques-trachtenberg-gymnastique-cerebrale` | 878 | 12 | 3 | 5 | **PASS** |
 | **FR** | `/fr/blog/techniques-sudoku-expert-demineur-deduction-logique` | `/en/blog/expert-sudoku-techniques-minesweeper-deductive-logic` | 975 | 6 | 3 | 5 | **PASS** |
 | **EN** | `/en/blog/expert-sudoku-techniques-minesweeper-deductive-logic` | `/fr/blog/techniques-sudoku-expert-demineur-deduction-logique` | 857 | 6 | 3 | 5 | **PASS** |
 | **FR** | `/fr/blog/test-de-stroop-mot-mystere-flexibilite-cognitive-vocabulaire` | `/en/blog/stroop-effect-test-word-guess-cognitive-flexibility` | 1363 | 8 | 3 | 5 | **PASS** |

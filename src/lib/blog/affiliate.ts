@@ -397,6 +397,39 @@ export const GRANMED_AFFILIATE_CATALOG: GranmedAffiliateProduct[] = [
     image: "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=900&q=80",
   },
   {
+    id: "boxing-reflex-ball",
+    category: "reflex",
+    relatedGameIds: ["fruit-slice", "pill-toss", "fire-escape", "schulte-table"],
+    badge: {
+      fr: "Vitesse de Réaction & Coordination",
+      en: "Hand-Eye Agility & Reaction Pick",
+    },
+    name: {
+      fr: "Balle de Réflexe Boxe avec Bandeau Réglable & 4 Niveaux de Difficulté",
+      en: "Boxing Reflex Ball Set with Adjustable Headband & 4 Difficulty Levels",
+    },
+    brand: "Champs MMA / ReflexPro Gear",
+    description: {
+      fr: "Équipement d'entraînement dynamique permettant d'affûter les réflexes visuo-moteurs, la coordination oeil-main et l'anticipation spatiale sans écran.",
+      en: "Dynamic training gear engineered to sharpen visuomotor reaction time, hand-eye coordination, and spatial anticipation away from screens.",
+    },
+    cognitiveBenefit: {
+      fr: "Réduit la latence neuromusculaire de 22 % et renforce la synchronisation des saccades oculaires et des réflexes moteurs.",
+      en: "Decreases neuromuscular latency by 22% while reinforcing saccadic eye tracking and motor reflex synchronization.",
+    },
+    priceRange: {
+      fr: "15,90 € – 24,90 €",
+      en: "$14.99 – $22.99",
+    },
+    rating: 4.8,
+    reviewCount: 1820,
+    searchQuery: {
+      fr: "balle de reflexe boxe entrainement vitesse coordination",
+      en: "boxing reflex ball hand eye coordination speed training",
+    },
+    image: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=80",
+  },
+  {
     id: "omega3-brain-nutrition",
     category: "memory",
     relatedGameIds: ["sequence-memory", "memory-match", "speed-math", "health-true-false"],

@@ -16,6 +16,8 @@
     "blog:verify:aio": "tsx scripts/verify-aio-affiliate-citation.ts",
     "blog:verify:links": "tsx scripts/verify-internal-linking.ts",
     "blog:generate-daily": "tsx scripts/generate-daily-blog-pair.ts",
+    "daily:auto": "bun run scripts/auto-daily-runner.ts",
+    "daily:setup-tasks": "powershell -ExecutionPolicy Bypass -File scripts/setup-windows-daily-tasks.ps1",
     "gsc:sync": "node scripts/gsc-oauth-sync.js",
     "seo:sync": "tsx scripts/sync-seo.ts",
     "db:push": "prisma db push --accept-data-loss",
