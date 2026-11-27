@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -383,7 +383,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/guides"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,7 +392,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/guides"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,7 +401,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/blog"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/blog"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -410,9 +410,27 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/blog"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/blog"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.granmed.store/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.granmed.store/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.granmed.store/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.granmed.store/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.granmed.store/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.granmed.store/fr/blog/jeu-memory-plasticite-hippocampe-omega-3-sommeil-reparateur</loc>

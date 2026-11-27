@@ -1,8 +1,8 @@
 # Rapport de Double Vérification SEO, GEO & AIO — Granmed.store
 
-- **Date de l'audit** : 2026-11-26T19:15:56.588Z
+- **Date de l'audit** : 2026-11-27T00:36:55.825Z
 - **Statut Global** : **100% PASS** (0 erreur)
-- **Articles audités** : 26 (13 FR + 13 EN)
+- **Articles audités** : 28 (14 FR + 14 EN)
 
 ## 1. Résultat des 5 Contrôles Obligatoires
 
@@ -18,6 +18,8 @@
 
 | Langue | Route Canonique | Route Jumelle | Mots | Stats Chiffrées | Sources E-E-A-T | FAQ | Statut |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **FR** | `/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue` | `/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain` | 912 | 14 | 3 | 5 | **PASS** |
+| **EN** | `/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain` | `/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue` | 855 | 15 | 3 | 5 | **PASS** |
 | **FR** | `/fr/blog/jeu-memory-plasticite-hippocampe-omega-3-sommeil-reparateur` | `/en/blog/memory-match-hippocampal-plasticity-omega-3-deep-sleep-recall` | 883 | 8 | 3 | 5 | **PASS** |
 | **EN** | `/en/blog/memory-match-hippocampal-plasticity-omega-3-deep-sleep-recall` | `/fr/blog/jeu-memory-plasticite-hippocampe-omega-3-sommeil-reparateur` | 855 | 8 | 3 | 5 | **PASS** |
 | **FR** | `/fr/blog/fluidite-verbale-acces-lexical-anagrammes-gymnastique-linguistique` | `/en/blog/verbal-fluency-lexical-retrieval-anagram-word-puzzles-cognitive-reserve` | 952 | 12 | 3 | 5 | **PASS** |

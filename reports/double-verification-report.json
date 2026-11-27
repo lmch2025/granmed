@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-26T19:15:56.588Z",
+  "generatedAt": "2026-11-27T00:36:55.825Z",
   "overallStatus": "100% PASS",
-  "totalArticles": 26,
+  "totalArticles": 28,
   "checks": {
     "noPollution": true,
     "affiliateAlignment": true,
@@ -9,6 +9,30 @@
     "internalLinking": true
   },
   "articles": [
+    {
+      "id": "fr-pair-14-zen-fishing-sustained-attention",
+      "lang": "fr",
+      "route": "/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue",
+      "twinRoute": "/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain",
+      "wordCount": 912,
+      "numericStatsCount": 14,
+      "sourcesCount": 3,
+      "faqCount": 5,
+      "longTailCount": 5,
+      "status": "PASS"
+    },
+    {
+      "id": "en-pair-14-zen-fishing-sustained-attention",
+      "lang": "en",
+      "route": "/en/blog/sustained-attention-calm-vigilance-protect-reflexes-digital-eye-strain",
+      "twinRoute": "/fr/blog/attention-soutenue-vigilance-zen-fatigue-oculaire-lumiere-bleue",
+      "wordCount": 855,
+      "numericStatsCount": 15,
+      "sourcesCount": 3,
+      "faqCount": 5,
+      "longTailCount": 5,
+      "status": "PASS"
+    },
     {
       "id": "fr-pair-13-memory-match-hippocampal-plasticity",
       "lang": "fr",
